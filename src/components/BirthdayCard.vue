@@ -1,10 +1,15 @@
 <script setup>
 import BirthdayHeader from './BirthdayHeader.vue'
+import BirthdayPhoto2 from './BirthdayPhoto2.vue'
 import BirthdayPhoto from './BirthdayPhoto.vue'
 import CountdownTimer from './CountdownTimer.vue'
 import BirthdayInfo from './BirthdayInfo.vue'
 import WhatsappButtons from './WhatsappButtons.vue'
 import BirthdayFooter from './BirthdayFooter.vue'
+import QueLlevamos from './QueLlevamos.vue'
+import { useRole } from '../composable/useRole.js'
+
+const { role } = useRole()
 </script>
 
 <template>
@@ -19,9 +24,16 @@ import BirthdayFooter from './BirthdayFooter.vue'
 
     <BirthdayInfo />
 
-        <hr class="card__divider" />
+    <hr class="card__divider" />
         
     <WhatsappButtons />
+
+    <QueLlevamos v-if="role !== 's'" />
+
+    <hr class="card__divider" />
+
+    <BirthdayPhoto2 />
+
     <BirthdayFooter />
 
     <div class="card__ornament card__ornament--bottom" aria-hidden="true"></div>

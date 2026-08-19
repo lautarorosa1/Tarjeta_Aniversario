@@ -12,6 +12,7 @@ export const birthday = {
 
   // Foto principal (colocar el archivo en public/images/foto.jpg)
   photo: '/images/foto.jpg',
+  photo2: '/images/foto2.jpg',
 
   // Cita bíblica que acompaña la portada
   verse: `“Cantaré eternamente la misericordia de Dios”\n- Salmo 88 (89), 2 -`,
@@ -37,7 +38,7 @@ export const birthday = {
 
   // Mensajes prearmados para los botones de WhatsApp
   confirmMessage:
-    'Hola! Soy [NOMBRE DEL INVITADO]. Confirmo mi asistencia a la celebración del 25 aniversario sacerdotal. 🎉',
+    'Hola! Soy [NOMBRE DEL INVITADO]. Confirmo mi asistencia a la celebración del 25 aniversario sacerdotal.',
 
   receiptMessage:
     'Hola! Soy [NOMBRE DEL INVITADO]. Te envío el comprobante del pago para la celebración del 25 aniversario sacerdotal.',
