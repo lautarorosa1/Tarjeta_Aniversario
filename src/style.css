@@ -1,0 +1,115 @@
+/* -----------------------------------------------------------------------
+   Design tokens
+   Paleta cálida e íntima, inspirada en pergamino, cera y vino litúrgico.
+   ----------------------------------------------------------------------- */
+:root {
+  --color-bg-1: #f6ede0;
+  --color-bg-2: #efe1cd;
+  --color-card: #fffcf6;
+  --color-wine: #6e2032;
+  --color-wine-dark: #501622;
+  --color-gold: #b08d57;
+  --color-gold-light: #d9bd8b;
+  --color-sage: #7c8a6e;
+  --color-ink: #322822;
+  --color-ink-soft: #6f6259;
+  --color-whatsapp: #2fa84f;
+
+  --font-display: 'Cormorant Garamond', 'Georgia', serif;
+  --font-body: 'Jost', 'Segoe UI', sans-serif;
+
+  --radius-lg: 28px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+
+  --shadow-card: 0 24px 60px -24px rgba(80, 22, 34, 0.35);
+  --shadow-soft: 0 10px 24px -12px rgba(50, 40, 34, 0.25);
+
+  --space-section: 2.75rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background: radial-gradient(circle at 50% 0%, var(--color-bg-2) 0%, var(--color-bg-1) 55%, #e9d9bf 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+/* Utilidad de texto ---------------------------------------------------- */
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.divider {
+  width: 46px;
+  height: 2px;
+  margin: 0.9rem auto;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+  border: none;
+}
+
+/* Animaciones ------------------------------------------------------------ */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fade-up 0.7s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
