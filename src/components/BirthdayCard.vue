@@ -26,7 +26,7 @@ const { role } = useRole()
 
     <hr class="card__divider" />
         
-    <WhatsappButtons />
+    <WhatsappButtons v-if="role === 's'" />
 
     <QueLlevamos v-if="role !== 's'" />
 
